@@ -5,7 +5,7 @@
 h1 {
   color: grey;
   font-family: arial;
-  margin: 10px 0px 15px 1px;
+  margin: 10px 0px 15px 90px;
 }
 
 h3 {
@@ -74,26 +74,30 @@ p {
 
 .img-overlay-wrap {
   position: relative;
-  float: left;
-  width: 1050px;
+  float: left;  
+  sddswidth: 1050px; 
+  width: 850px; 
 }
 
 .list_view {
   position: relative;
-  height: 510px;
-  float: top;
+  height: 310px;
+  dfdfdheight: 510px;
+  float: left;
+  width:335px;
 }
 
 .calendar_view {
   position: relative;
-  float: bottom;
+  float: left;
+  width: 130px;
 }
 
 .events {
   position: relative;
   float: right;
   background-color: black;
-  width: 280px;
+  width: 480px;
   height: 752px;
 }
  

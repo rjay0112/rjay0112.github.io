@@ -62,6 +62,7 @@ important_dates = [
   [["Nov", 17, 2026], "Dodgeball 9pm", "Event"],
   [["Nov", 24, 2026], "Dodgeball 8pm", "Event"],
   [["Nov", 26, 2026], "Distillery Market Chris/Vanessa 4pm", "Event"],
+  [["Dec", 13, 2026], "Dodgeball Dinner 6:30pm", "Event"],
   [["Dec", 19, 2026], "New York Holiday Trip", "Trip"],
   [["Dec", 26, 2026], "Dad Birthday", "Bday"],
   [["Dec", 27, 2026], "Team Canada Hockey Watching at Nicoles", "Event"],
@@ -223,11 +224,14 @@ function populateUpcomingList(){
 function populateCalendar(){
   first_of_month = new Date()
   first_of_month.setDate(first_of_month.getDate()-(first_of_month.getDate()-1))
+  console.log(first_of_month.getMonth())
   calendar = document.getElementsByClassName("month_cal")
   //console.log(calendar)
+  let set_month= first_of_month 
+  set_month.setMonth(set_month.getMonth()-1)
   for (var i=0;i<calendar.length;i++){
-    let set_month= first_of_month
-    set_month.setMonth(set_month.getMonth()+i)
+    set_month.setMonth(set_month.getMonth()+1)
+    console.log(set_month.getMonth())
 
     calendar[i].children[0].innerHTML=month_to_text(set_month.getMonth())[0]
     //console.log(month_to_text(set_month.getMonth())[0])
