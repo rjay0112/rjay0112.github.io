@@ -21,6 +21,7 @@
 //handle trips on calendar split between months
 //calendar and events check year not just month/day
 //add in remaining birthdays
+//change events naming
 
 birthdays = [
   [[1, 3, 2026], "Vanessa's Birthday", "Bday"],
