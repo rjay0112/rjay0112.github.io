@@ -34,7 +34,7 @@ table {
   padding-top:3px;
   position: relative;
   float: left;
-  width: 34px;
+  width: 55px;
   text-align: center;
 }
 
@@ -47,29 +47,30 @@ p {
 
 .month {
   color: grey;
-  font-size: 15px;
+  font-size: 22px;
 }
 
 .day {
   color: grey;
-  font-size: 18px;
+  font-size: 22px;
 }
 .title {
   position: relative;
   font-family: arial;
   float: left;
   color: grey;
-  font-size: 18px;
-  width: 238px;
+  font-size: 22px;
+  width: 268px;
   padding-left:8px;
   padding-top: 4px;
-  line-height: 16px;
+  line-height: 22px;
   vertical-align: middle;
 }
 
 .event{
   height: auto;
   display: inline-block;
+  margin-bottom:4px;
 }
 
 .img-overlay-wrap {
@@ -81,8 +82,6 @@ p {
 
 .list_view {
   position: relative;
-  height: 310px;
-  dfdfdheight: 510px;
   float: left;
   width:335px;
 }

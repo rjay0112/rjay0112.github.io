@@ -14,60 +14,81 @@
 //[DONE]dark mode
 //allow for multi dates
 //give shatha a hug
-//add in real dates and plans
 //adjust mappings
 //adjust urgency colours
 //add anniversary category & colour
 //Auto page refresh
+//handle trips on calendar split between months
+//calendar and events check year not just month/day
+//add in remaining birthdays
+
+birthdays = [
+  [[1, 3, 2026], "Vanessa's Birthday", "Bday"],
+  [[1, 12, 2026], "Handsome, smart, lovely husband's Birthday", "Bday"],
+  [[1, 12, 2026], "Taylor's Birthday", "Bday"],
+  [[1, 24, 2026], "Amal's Birthday", "Bday"],
+  [[1, 24, 2026], "Ellie's Birthday", "Bday"],
+  [[3, 20, 2026], "Amjad's Birthday", "Bday"],
+  [[4, 12, 2026], "Fahed's Birthday", "Bday"],
+  [[4, 12, 2026], "Razan's Birthday", "Bday"],
+  [[6, 1, 2026], "Andrew's Birthday", "Bday"],
+  [[6, 8, 2026], "Andrew's Birthday", "Bday"],
+  [[7, 31, 2026], "Krystyna's Birthday", "Bday"],
+  [[7, 31, 2026], "Krystyna's Birthday", "Bday"],
+  [[7, 31, 2026], "Krystyna's Birthday", "Bday"],
+  [[8, 11, 2026], "Rocket Birthday", "Bday"],
+  [[8, 18, 2026], "Nick's Birthday", "Bday"],
+  [[9, 8, 2026], "Brayden's Birthday", "Bday"],
+  [[9, 12, 2026], "Ethan's Birthday", "Bday"],
+  [[9, 17, 2026], "Chris's Birthday", "Bday"],
+  [[10, 13, 2026], "Sean & Nicole's Anniversary", "Bday"],
+  [[10, 22, 2026], "Grandma's Birthday", "Bday"],
+  [[10, 25, 2026], "Nicole's Birthday", "Bday"],
+  [[10, 26, 2026], "Isla's Birthday", "Bday"],
+  [[11, 8, 2026], "Shatha's Birthday", "Bday"],
+  [[12, 26, 2026], "Dad Birthday", "Bday"]
+]
+
+trips = [
+  [[8, 21, 2026, 8, 23, 2026], "Aug 21-23 Andrew Cottage", "Trip"],
+  [[9, 3, 2026, 9, 6, 2026], "Sept 3-6 Ottawa Road Trip", "Trip"],
+  [[11, 8, 2026, 11, 12, 2026], "The Canadian Toronto-Vancouver Train", "Trip"],
+  [[11, 12, 2026, 11, 15, 2026], "Vancouver Explore", "Trip"],
+  [[12, 19, 2026, 12, 22, 2026], "New York Holiday Trip", "Trip"]
+]
 
 important_dates = [
-  [["July", 24, 2026], "Toronto Island Disc Golf", "Event"],
-  [["July", 27, 2026], "Heartstopper Trivia Black Sheep 6:30-9:30 pm", "Event"],
-  [["July", 28, 2026], "Disney Trivia Hemmingways 6:00-9:30 pm", "Event"],
-  [["July", 31, 2026], "Krystyna's Birthday", "Bday"],
-  [["Aug", 1, 2026], "Krystyna's Birthday Party 4:00 pm", "Event"],
-  [["Aug", 2, 2026], "Alice Oseman Book Signing Indigo Yorkdale 5:00-6:00 pm", "Event"],
-  [["Aug", 7, 2026], "SpiderMan Movie ??", "Event"],
-  [["Aug", 11, 2026], "Rocket Birthday", "Bday"],
-  [["Aug", 18, 2026], "Nick's Birthday", "Bday"],
-  [["Aug", 21, 2026], "Aug 21-23 Andrew Cottage", "Trip"],
-  [["Aug",29,2026], "Merrittville Races", "Event"],
-  [["Aug",31,2026], "The EX", "Event"],
-  [["Sept", 3, 2026], "Sept 3-6 Ottawa Road Trip", "Trip"],
-  [["Sept", 7, 2026], "Shatha's First Day of School", "Event"],
-  [["Sept", 8, 2026], "Brayden's Birthday", "Bday"],
-  [["Sept", 12, 2026], "Ethan's Birthday", "Bday"],
-  [["Sept", 17, 2026], "Chris's Birthday", "Bday"],
-  [["Sept", 22, 2026], "Dodgeball 9pm", "Event"],
-  [["Sept", 25, 2026], "Trivia Boston Pizza Courtney Park 6:30pm", "Event"],
-  [["Sept", 29, 2026], "Dodgeball 9pm", "Event"],
-  [["Oct", 3, 2026], "Tentative FriendsGiving", "Event"],
-  [["Oct", 6, 2026], "Dodgeball 9pm", "Event"],
-  [["Oct", 11, 2026], "anti capitalist book fair", "Event"],
-  [["Oct", 13, 2026], "Dodgeball 8pm", "Event"],
-  [["Oct", 13, 2026], "Sean & Nicole's Anniversary", "Bday"],
-  [["Oct", 20, 2026], "Dodgeball 8pm", "Event"],
-  [["Oct", 22, 2026], "Grandma's Birthday", "Bday"],
-  [["Oct", 25, 2026], "Nicole's Birthday", "Bday"],
-  [["Oct", 26, 2026], "Isla's Birthday", "Bday"],
-  [["Oct", 27, 2026], "Dodgeball 8pm", "Event"],
-  [["Oct", 31, 2026], "Pumpkin Carving", "Event"],
-  [["Nov", 3, 2026], "Dodgeball 9pm", "Event"],
-  [["Nov", 4, 2026], "Shatha Birthday Mandarin??", "Event"],
-  [["Nov", 7, 2026], "Family dinner", "Event"],
-  [["Nov", 7, 2026], "The Sugar Post Candy Store!", "Event"],
-  [["Nov", 8, 2026], "Shatha's Birthday", "Bday"],
-  [["Nov", 9, 2026], "The Canadian Toronto-Vancouver Train", "Trip"],
-  [["Nov", 15, 2026], "Flight back from Vancouver", "Trip"],
-  [["Nov", 17, 2026], "Dodgeball 9pm", "Event"],
-  [["Nov", 24, 2026], "Dodgeball 8pm", "Event"],
-  [["Nov", 26, 2026], "Distillery Market Chris/Vanessa 4pm", "Event"],
-  [["Dec", 13, 2026], "Dodgeball Dinner 6:30pm", "Event"],
-  [["Dec", 19, 2026], "New York Holiday Trip", "Trip"],
-  [["Dec", 26, 2026], "Dad Birthday", "Bday"],
-  [["Dec", 27, 2026], "Team Canada Hockey Watching at Nicoles", "Event"],
-  [["Dec", 31, 2026], "Nutcracker 11am", "Event"],
-  [["Dec", 31, 2026], "New Years Eves at Krystynas", "Event"]
+  [[7, 24, 2026], "Toronto Island Disc Golf", "Event"],
+  [[7, 27, 2026], "Heartstopper Trivia Black Sheep 6:30-9:30 pm", "Event"],
+  [[7, 28, 2026], "Disney Trivia Hemmingways 6:00-9:30 pm", "Event"],
+  [[8, 1, 2026], "Krystyna's Birthday Party 4:00 pm", "Event"],
+  [[8, 2, 2026], "Alice Oseman Book Signing Indigo Yorkdale 5:00-6:00 pm", "Event"],
+  [[8, 7, 2026], "SpiderMan Movie ??", "Event"],
+  [[8,29,2026], "Merrittville Races", "Event"],
+  [[8,31,2026], "The EX", "Event"],
+  [[9, 7, 2026], "Shatha's First Day of School", "Event"],
+  [[9, 22, 2026], "Dodgeball 9pm", "Event"],
+  [[9, 25, 2026], "Trivia Boston Pizza Courtney Park 6:30pm", "Event"],
+  [[9, 29, 2026], "Dodgeball 9pm", "Event"],
+  [[10, 3, 2026], "Tentative FriendsGiving", "Event"],
+  [[10, 6, 2026], "Dodgeball 9pm", "Event"],
+  [[10, 11, 2026], "anti capitalist book fair", "Event"],
+  [[10, 13, 2026], "Dodgeball 8pm", "Event"],
+  [[10, 20, 2026], "Dodgeball 8pm", "Event"],
+  [[10, 27, 2026], "Dodgeball 8pm", "Event"],
+  [[10, 31, 2026], "Pumpkin Carving", "Event"],
+  [[11, 3, 2026], "Dodgeball 9pm", "Event"],
+  [[11, 4, 2026], "Shatha Birthday Mandarin??", "Event"],
+  [[11, 7, 2026], "Family dinner", "Event"],
+  [[11, 7, 2026], "The Sugar Post Candy Store!", "Event"],
+  [[11, 17, 2026], "Dodgeball 9pm", "Event"],
+  [[11, 24, 2026], "Dodgeball 8pm", "Event"],
+  [[11, 26, 2026], "Distillery Market Chris/Vanessa 4pm", "Event"],
+  [[12, 13, 2026], "Dodgeball Dinner 6:30pm", "Event"],
+  [[12, 17, 2026], "Doomsday Scotiabank 7:10pm", "Event"],
+  [[12, 27, 2026], "Team Canada Hockey Watching at Nicoles", "Event"],
+  [[12, 31, 2026], "Nutcracker 11am", "Event"],
+  [[12, 31, 2026], "New Years Eves at Krystynas", "Event"]
 ]
 
 cleaning_durations = [
@@ -175,50 +196,104 @@ function colourCheck(){
     }
   }
 }
+
+function calcUpcomingList(listSize){
+  let upcomingList = []
+  let cur_date = new Date();
+  cur_date.setDate(cur_date.getDate()-1)
+  let bDay_count = 0
+  let trips_count=-1
+  let events_count=-1
+  for (var i=0;i<birthdays.length;i++){
+    if(new Date(cur_date.getFullYear(),birthdays[i][0][0]-1,birthdays[i][0][1])>=cur_date){
+      bDay_count = i
+      console.log("bDay:"+bDay_count)
+      break
+    }
+  }
+  for (var i=0;i<trips.length;i++){
+    if(new Date(trips[i][0][2],trips[i][0][0]-1,trips[i][0][1])>=cur_date){
+      trips_count = i
+      console.log("trips:"+trips_count)
+      break
+    }
+  }
+  for (var i=0;i<important_dates.length;i++){
+    if(new Date(important_dates[i][0][2],important_dates[i][0][0]-1,important_dates[i][0][1])>=cur_date){
+      events_count = i
+      console.log("events:"+events_count)
+      console.log(cur_date)
+      console.log(important_dates[events_count])
+      break
+    }
+  }
+
+  while(upcomingList.length<listSize){
+    bDay_date = new Date(cur_date.getFullYear(),birthdays[bDay_count][0][0]-1,birthdays[bDay_count][0][1])
+    if (trips_count<0){
+      trips_date = new Date(2050,11,31)
+    }else{
+      trips_date = new Date(trips[trips_count][0][2],trips[trips_count][0][0]-1,trips[trips_count][0][1])
+    }
+    if (events_count<0){
+      events_date = new Date(2050,11,31)
+    }else{
+      events_date = new Date(important_dates[events_count][0][2],important_dates[events_count][0][0]-1,important_dates[events_count][0][1])
+    }
+    if (trips_date<events_date && trips_date<bDay_date){
+      upcomingList.push(trips[trips_count])
+      trips_count=trips_count+1
+      if (trips_count==trips.length) {
+        trips_count=-1
+      }
+    }
+    else if (events_date<trips_date && events_date<bDay_date){
+      upcomingList.push(important_dates[events_count])
+      events_count=events_count+1
+      if(events_count==important_dates.length){
+        events_count=-1
+      }
+    }
+    else {
+      upcomingList.push(birthdays[bDay_count])
+      bDay_count=bDay_count+1
+      if(bDay_count==birthdays.length){
+        cur_date.setFullYear(cur_date.getFullYear()+1)
+        bDay_count=0
+      }
+    }
+
+  }
+  console.log(upcomingList)
+  return upcomingList
+}
+
 //13 things
 function populateUpcomingList(){
   found_month=false
   month_counter=0
   listItems = document.getElementsByClassName("list_view")[0]
-  //console.log(listItems)
-  current_date = new Date();
-  while(found_month==false){
-    if(month_counter>0){
-      current_date = new Date(current_date.getFullYear(),current_date.getMonth()+1,1)
+  upcoming_list = calcUpcomingList(listItems.children.length)
+  for (var i=0;i<upcoming_list.length;i++){
+    event_child=listItems.children[i]
+    e_date = event_child.children[0]
+    e_text = event_child.children[1]
+    e_date.style.borderRadius = "4px"
+    if(upcoming_list[i][2]=="Bday"){
+      e_date.style.backgroundColor = "#444400"
+      e_date.children[1].innerHTML=upcoming_list[i][0][1]
     }
-    for (var i=0;i<important_dates.length;i++){
-      if(important_dates[i][0][0]==month_to_text(current_date.getMonth())[1]&&important_dates[i][0][1]>=current_date.getDate()){
-        found_month=true
-        for (var j=0;j<listItems.children.length;j++){
-        //for (const event_child of listItems.children){
-          if((i+j)>=important_dates.length){
-            break
-          }
-          event_child=listItems.children[j]
-          e_date = event_child.children[0]
-          e_text = event_child.children[1]
-          e_date.style.borderRadius = "4px"
-          if(important_dates[i+j][2]=="Bday"){
-            e_date.style.backgroundColor = "#444400"
-          }
-          else if(important_dates[i+j][2]=="Event"){
-            e_date.style.backgroundColor = "#004444"
-          }
-          else if(important_dates[i+j][2]=="Trip"){
-            e_date.style.backgroundColor = "#440044"
-          }
-          e_date.children[0].innerHTML=important_dates[i+j][0][0]
-          e_date.children[1].innerHTML=important_dates[i+j][0][1]
-          e_text.innerHTML=important_dates[i+j][1]
-        }
-      break
-
-      }
+    else if(upcoming_list[i][2]=="Event"){
+      e_date.style.backgroundColor = "#004444"
+      e_date.children[1].innerHTML=upcoming_list[i][0][1]
     }
-    month_counter=month_counter+1
+    else if(upcoming_list[i][2]=="Trip"){
+      e_date.style.backgroundColor = "#440044"
+      e_date.children[1].innerHTML=upcoming_list[i][0][1] + "-" + upcoming_list[i][0][4]
+    }
+    e_date.children[0].innerHTML=month_to_text(upcoming_list[i][0][0]-1)[1]
+    e_text.innerHTML=upcoming_list[i][1]
   }
-
-
 }
 
 function populateCalendar(){
@@ -235,7 +310,7 @@ function populateCalendar(){
 
     calendar[i].children[0].innerHTML=month_to_text(set_month.getMonth())[0]
     //console.log(month_to_text(set_month.getMonth())[0])
-    month_short = month_to_text(set_month.getMonth())[1]
+    month_short = set_month.getMonth()+1
     //left off having start day of week and number of days in month
     //need to iterate through rows of tables
     cal_table = calendar[i].children[1].children[0]
@@ -244,22 +319,42 @@ function populateCalendar(){
     //console.log(set_month)
     days_in_month = daysInMonth(set_month.getMonth()+1,set_month.getFullYear())
     //console.log(days_in_month)
+    today_cal = new Date()
     for (var j=1;j<cal_table.children.length;j++){ //each row in table
       for (var k=0;k<cal_table.children[j].children.length;k++){ //each date/cell
         cal_table.children[j].children[k].style.backgroundColor="#000000" 
         if(day_count>0 && day_count<=days_in_month){
           cal_table.children[j].children[k].innerHTML=day_count
+          if(today_cal.getMonth()==(month_short-1) && today_cal.getDate()==day_count){
+            cal_table.children[j].children[k].style.color="red"
+            console.log("yep 13th" +day_count)
+
+          }
           for (var l=0;l<important_dates.length;l++){
             if(important_dates[l][0][0]==month_short && important_dates[l][0][1]==day_count){
-              if(important_dates[l][2]=="Bday"){
-                cal_table.children[j].children[k].style.backgroundColor="#444400"
-              }else if(important_dates[l][2]=="Event"){
+              if(important_dates[l][2]=="Event"){
                 cal_table.children[j].children[k].style.backgroundColor="#004444"
-              }else if(important_dates[l][2]=="Trip"){
+                console.log(today_cal.getMonth()==month_short-1)
+                console.log(today_cal.getMonth()+"-"+month_short)
+                console.log(today_cal.getDay()+"sdd")
+              }
+            }
+          }
+          for (var l=0;l<birthdays.length;l++){
+            if(birthdays[l][0][0]==month_short && birthdays[l][0][1]==day_count){
+              if(birthdays[l][2]=="Bday"){
+                cal_table.children[j].children[k].style.backgroundColor="#444400"
+              }
+            }
+          }
+          for (var l=0;l<trips.length;l++){
+            if(trips[l][0][0]==month_short && (trips[l][0][1]<=day_count&&trips[l][0][4]>=day_count)){
+              if(trips[l][2]=="Trip"){
                 cal_table.children[j].children[k].style.backgroundColor="#440044"
               }
             }
           }
+
         }else{
           cal_table.children[j].children[k].innerHTML=""
         }
