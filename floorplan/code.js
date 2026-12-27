@@ -87,9 +87,11 @@ important_dates = [
   [[11, 26, 2026], "Distillery Market Chris/Vanessa 4pm", "Event"],
   [[12, 13, 2026], "Dodgeball Dinner 6:30pm", "Event"],
   [[12, 17, 2026], "Doomsday Scotiabank 7:10pm", "Event"],
+  [[12, 26, 2026], "Chris Lego Day", "Event"],
   [[12, 27, 2026], "Team Canada Hockey Watching at Nicoles", "Event"],
+  [[12, 30, 2026], "Ikea Chris Vanessa 3pm?", "Event"],
   [[12, 31, 2026], "Nutcracker 11am", "Event"],
-  [[12, 31, 2026], "New Years Eves at Krystynas", "Event"]
+  [[12, 31, 2026], "New Years Eves at Krystynas", "Event"],
 ]
 
 cleaning_durations = [
