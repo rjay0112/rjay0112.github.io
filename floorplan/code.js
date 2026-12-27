@@ -91,7 +91,7 @@ important_dates = [
   [[12, 27, 2026], "Team Canada Hockey Watching at Nicoles", "Event"],
   [[12, 30, 2026], "Ikea Chris Vanessa 3pm?", "Event"],
   [[12, 31, 2026], "Nutcracker 11am", "Event"],
-  [[12, 31, 2026], "New Years Eves at Krystynas", "Event"],
+  [[12, 31, 2026], "New Years Eves at Krystynas", "Event"]
 ]
 
 cleaning_durations = [
