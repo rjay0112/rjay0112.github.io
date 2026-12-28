@@ -204,7 +204,7 @@ function calcUpcomingList(listSize){
   let upcomingList = []
   let cur_date = new Date();
   cur_date.setDate(cur_date.getDate()-1)
-  let bDay_count = 0
+  let bDay_count = -1
   let trips_count=-1
   let events_count=-1
   for (var i=0;i<birthdays.length;i++){
@@ -232,7 +232,13 @@ function calcUpcomingList(listSize){
   }
 
   while(upcomingList.length<listSize){
-    bDay_date = new Date(cur_date.getFullYear(),birthdays[bDay_count][0][0]-1,birthdays[bDay_count][0][1])
+    if(bDay_count<0){
+      bDay_date = new Date(cur_date.getFullYear()+1,birthdays[bDay_count][0][0]-1,birthdays[bDay_count][0][1])
+      bDay_count=0
+    }
+    else{
+      bDay_date = new Date(cur_date.getFullYear(),birthdays[bDay_count][0][0]-1,birthdays[bDay_count][0][1])
+    }
     if (trips_count<0){
       trips_date = new Date(2050,11,31)
     }else{
