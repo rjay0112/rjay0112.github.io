@@ -19,7 +19,7 @@
 //add anniversary category & colour
 //Auto page refresh
 //handle trips on calendar split between months
-//calendar and events check year not just month/day
+//Done?calendar and events check year not just month/day
 //add in remaining birthdays
 //change events naming convention
 
@@ -230,15 +230,15 @@ function calcUpcomingList(listSize){
       break
     }
   }
+  if(bDay_count<0){
+    bDay_count=0
+    bDay_date = new Date(cur_date.getFullYear()+1,birthdays[bDay_count][0][0]-1,birthdays[bDay_count][0][1])
+  }
+  else{
+    bDay_date = new Date(cur_date.getFullYear(),birthdays[bDay_count][0][0]-1,birthdays[bDay_count][0][1])
+  }
 
   while(upcomingList.length<listSize){
-    if(bDay_count<0){
-      bDay_date = new Date(cur_date.getFullYear()+1,birthdays[bDay_count][0][0]-1,birthdays[bDay_count][0][1])
-      bDay_count=0
-    }
-    else{
-      bDay_date = new Date(cur_date.getFullYear(),birthdays[bDay_count][0][0]-1,birthdays[bDay_count][0][1])
-    }
     if (trips_count<0){
       trips_date = new Date(2050,11,31)
     }else{
